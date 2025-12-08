@@ -1,4 +1,4 @@
-// app/page.tsx
+
 "use client";
 
 import { Sparkles } from "lucide-react";
